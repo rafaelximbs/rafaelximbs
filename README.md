@@ -33,21 +33,6 @@ Trabalho com qualidade da experiência do usuário, operações digitais, onboar
 
 ---
 
-## 📊 Estatísticas
-
-<!-- Opcional: os cards só ficam interessantes com atividade regular em repositórios públicos. -->
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rafaelximbs&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&include_all_commits=true&count_private=false" alt="Estatísticas do GitHub">
-  <img height="180" src="https://streak-stats.demolab.com?user=rafaelximbs&theme=transparent&hide_border=true&locale=pt-br" alt="Sequência de contribuições">
-</p>
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelximbs&layout=compact&theme=transparent&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
-</p>
-
----
-
 ## 💻 Projetos em destaque
 
 ### Anotei — controle financeiro pessoal
