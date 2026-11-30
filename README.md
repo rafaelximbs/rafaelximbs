@@ -38,12 +38,12 @@ Trabalho com qualidade da experiência do usuário, operações digitais, onboar
 <!-- Opcional: os cards só ficam interessantes com atividade regular em repositórios públicos. -->
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=PereiraJusto&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&include_all_commits=true&count_private=false" alt="Estatísticas do GitHub">
-  <img height="180" src="https://streak-stats.demolab.com?user=PereiraJusto&theme=transparent&hide_border=true&locale=pt-br" alt="Sequência de contribuições">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rafaelximbs&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&include_all_commits=true&count_private=false" alt="Estatísticas do GitHub">
+  <img height="180" src="https://streak-stats.demolab.com?user=rafaelximbs&theme=transparent&hide_border=true&locale=pt-br" alt="Sequência de contribuições">
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PereiraJusto&layout=compact&theme=transparent&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelximbs&layout=compact&theme=transparent&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
 </p>
 
 ---
@@ -59,7 +59,7 @@ Aplicação que lê notas fiscais, organiza itens e ajuda a montar a lista de co
 ### PSWGEN — gerador de senhas no navegador
 Gerador de senhas em HTML, CSS e JavaScript, com aleatoriedade local (sem servidor e sem guardar senha).
 
-➡️ [Ver repositório](https://github.com/PereiraJusto/pswgen)
+➡️ [Ver repositório](https://github.com/rafaelximbs/pswgen)
 
 ---
 
@@ -68,4 +68,4 @@ Gerador de senhas em HTML, CSS e JavaScript, com aleatoriedade local (sem servid
 Vamos conversar sobre qualidade, operações, dados ou desenvolvimento júnior:
 
 - LinkedIn: [linkedin.com/in/rsilvapereira](https://www.linkedin.com/in/rsilvapereira)
-- GitHub: [github.com/PereiraJusto](https://github.com/PereiraJusto)
+- GitHub: [github.com/rafaelximbs](https://github.com/rafaelximbs)
